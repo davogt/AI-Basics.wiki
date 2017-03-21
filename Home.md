@@ -1,0 +1,6 @@
+Welcome to the AI-Basics wiki!
+
+In this wiki I'll provide some theory on the algorithms implemented in this repository.
+
+
+1. [Random Sampling](https://github.com/davogt/AI-Basics/wiki/sampling)
